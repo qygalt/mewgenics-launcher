@@ -1,0 +1,6 @@
+# 统一用 LF，避免 Windows 上 checkout 成 CRLF 破坏 .sh / .py
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jar binary
+*.zip binary

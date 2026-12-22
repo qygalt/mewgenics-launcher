@@ -1,0 +1,35 @@
+# game-derived or bulky: never commit
+ref/
+gen/
+gen.new/
+gen.old/
+build/
+work/
+out/
+*.exe
+*.dll
+*.gpak
+*.so
+*.apk
+*.o
+*.oxx
+# third-party sources are fetched (see README), not vendored
+third_party/dl/
+third_party/SDL3-*/
+third_party/glslang-*/
+third_party/SPIRV-Cross-*/
+third_party/miniz/
+third_party/stb/
+# android build outputs
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/app/src/main/jniLibs/
+third_party/pcrecomp/
+tools/local.env
+*.jks
+*.keystore
+# 游戏成就图标与素材（版权原因，不入库）
+android/app/src/main/assets/ach/
+android/app/src/main/assets/*.png

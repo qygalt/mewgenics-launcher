@@ -1,0 +1,2 @@
+0x140BBC240  # tinfl_decompress -> runtime/src/hle_libs.c
+0x140A455E0  # DXT5 image compressor -> runtime/src/hle_libs.c

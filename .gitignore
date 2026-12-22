@@ -2,28 +2,50 @@
 resources.gpak
 *.gpak
 *.exe
-assets/mods/
-assets/fixshader/
-jniLibs/
+*.dll
 *.so
-
-# 安装包与签名
 *.apk
 *.aab
 *.keystore
 *.jks
+*.bak
+
+# 本地配置与签名信息
+local.env
 keystore.properties
 local.properties
 
-# 构建产物
-build/
+# 构建产物与生成代码
 out/
+build/
+work/
 work_apk/
+gen/
+gen.new/
+gen.old/
+ref/
 .gradle/
+*.o
+*.oxx
 *.class
 *.dex
+
+# 游戏资源（需自备，见 README）
+src/android/app/src/main/assets/mods/
+src/android/app/src/main/assets/fixshader/
+src/android/app/src/main/assets/ach/
+src/android/app/src/main/assets/*.png
+src/android/app/src/main/jniLibs/
+
+# 第三方源码（由 src/tools/fetch_deps.sh 获取，不随仓库分发）
+src/third_party/SDL3-*/
+src/third_party/glslang-*/
+src/third_party/SPIRV-Cross-*/
+src/third_party/dl/
+src/third_party/miniz/
+src/third_party/stb/
+src/third_party/pcrecomp/
 
 # 临时文件与本地笔记
 tmp/
 .workbuddy/
-*.bak

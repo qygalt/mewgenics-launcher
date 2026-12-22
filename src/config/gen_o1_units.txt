@@ -1,0 +1,9 @@
+recomp_funcs_0011
+recomp_funcs_0018
+recomp_funcs_0031
+recomp_funcs_0067
+recomp_funcs_0082
+recomp_funcs_0083
+recomp_funcs_0084
+recomp_funcs_0085
+recomp_funcs_0099
